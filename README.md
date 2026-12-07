@@ -1,2 +1,1 @@
 # my-stylist-app
-public 
